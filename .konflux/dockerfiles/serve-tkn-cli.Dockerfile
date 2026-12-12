@@ -1,5 +1,5 @@
 ARG GO_BUILDER=registry.redhat.io/ubi9/go-toolset:latest@sha256:87df76b7a413e22ea68c47bf6543ad08137d8842eabfe8c35a40bd13fe59f2c2
-ARG HTTPD_RUNTIME=registry.redhat.io/rhel9/httpd-24@sha256:434c9ae4cde0bf24714a9373269967ec3addecd951868437449302023ed648a1
+ARG HTTPD_RUNTIME=registry.redhat.io/rhel9/httpd-24@sha256:d2387d465e7444b84af85ed93c3368b13868ab80c081d632d29cd007c8c5930c
 
 FROM $GO_BUILDER AS builder
 USER root
